@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <button id="btnOcultarSlide">Ocultar</button>
+    <button id="btnMostrarSlide">Mostrar</button>
+
+    <div id="caja">
+        Este contenido ahora sí se desliza correctamente
+    </div>
+
+    <script>
+        $(document).ready(function () {
+            $("#btnOcultarSlide").click(function () {
+                $("#caja").slideUp(2000);
+            });
+
+            $("#btnMostrarSlide").click(function () {
+                $("#caja").slideDown(2000);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
